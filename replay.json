@@ -1,0 +1,5772 @@
+{
+ "scenario": "Claim Storm",
+ "grade": "S — Titan-grade",
+ "score": 17441,
+ "frames": [
+  {
+   "tick": 1,
+   "demand": 935,
+   "capacity": 1521,
+   "health": 100,
+   "latencyMs": 78,
+   "budget": 750,
+   "score": 442,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.52,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 2,
+   "demand": 947,
+   "capacity": 1519,
+   "health": 100,
+   "latencyMs": 79,
+   "budget": 750,
+   "score": 509,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.52,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 3,
+   "demand": 1009,
+   "capacity": 1517,
+   "health": 100,
+   "latencyMs": 84,
+   "budget": 750,
+   "score": 582,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.52,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 4,
+   "demand": 1018,
+   "capacity": 1514,
+   "health": 100,
+   "latencyMs": 85,
+   "budget": 750,
+   "score": 654,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.52,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 5,
+   "demand": 999,
+   "capacity": 1512,
+   "health": 100,
+   "latencyMs": 84,
+   "budget": 750,
+   "score": 726,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.51,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 6,
+   "demand": 1055,
+   "capacity": 1510,
+   "health": 100,
+   "latencyMs": 89,
+   "budget": 750,
+   "score": 801,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.51,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 7,
+   "demand": 1056,
+   "capacity": 1508,
+   "health": 100,
+   "latencyMs": 89,
+   "budget": 750,
+   "score": 876,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.51,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 8,
+   "demand": 1112,
+   "capacity": 1505,
+   "health": 100,
+   "latencyMs": 95,
+   "budget": 750,
+   "score": 956,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.51,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 9,
+   "demand": 1156,
+   "capacity": 1503,
+   "health": 100,
+   "latencyMs": 99,
+   "budget": 750,
+   "score": 1038,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.51,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 10,
+   "demand": 1143,
+   "capacity": 1501,
+   "health": 100,
+   "latencyMs": 98,
+   "budget": 750,
+   "score": 1120,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.51,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 11,
+   "demand": 1144,
+   "capacity": 1499,
+   "health": 100,
+   "latencyMs": 98,
+   "budget": 750,
+   "score": 1202,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.51,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 12,
+   "demand": 1221,
+   "capacity": 1497,
+   "health": 100,
+   "latencyMs": 106,
+   "budget": 750,
+   "score": 1289,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.51,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 13,
+   "demand": 1229,
+   "capacity": 1494,
+   "health": 100,
+   "latencyMs": 108,
+   "budget": 750,
+   "score": 1377,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.51,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 14,
+   "demand": 1198,
+   "capacity": 1492,
+   "health": 100,
+   "latencyMs": 105,
+   "budget": 750,
+   "score": 1462,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.5,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 15,
+   "demand": 1259,
+   "capacity": 1490,
+   "health": 100,
+   "latencyMs": 111,
+   "budget": 750,
+   "score": 1552,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.5,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 16,
+   "demand": 1214,
+   "capacity": 1488,
+   "health": 100,
+   "latencyMs": 107,
+   "budget": 750,
+   "score": 1639,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.5,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 17,
+   "demand": 1304,
+   "capacity": 1485,
+   "health": 100,
+   "latencyMs": 117,
+   "budget": 750,
+   "score": 1732,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.5,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 18,
+   "demand": 1296,
+   "capacity": 1483,
+   "health": 100,
+   "latencyMs": 201,
+   "budget": 750,
+   "score": 1825,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.5,
+   "bloat": 0.25,
+   "slowQueries": 1,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 18,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 19,
+   "demand": 1261,
+   "capacity": 1481,
+   "health": 100,
+   "latencyMs": 113,
+   "budget": 710,
+   "score": 1908,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.5,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 18,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 18,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 20,
+   "demand": 1337,
+   "capacity": 1479,
+   "health": 100,
+   "latencyMs": 122,
+   "budget": 710,
+   "score": 2004,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.5,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 18,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 18,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 21,
+   "demand": 1279,
+   "capacity": 1477,
+   "health": 100,
+   "latencyMs": 115,
+   "budget": 710,
+   "score": 2095,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.5,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 18,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 18,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 22,
+   "demand": 1361,
+   "capacity": 1474,
+   "health": 100,
+   "latencyMs": 125,
+   "budget": 710,
+   "score": 2192,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.5,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 0,
+   "log": [
+    {
+     "tick": 18,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 18,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 0,
+     "kind": "action",
+     "text": "Warm Cache (−$150)"
+    }
+   ]
+  },
+  {
+   "tick": 23,
+   "demand": 1365,
+   "capacity": 1884,
+   "health": 100,
+   "latencyMs": 94,
+   "budget": 590,
+   "score": 2270,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.49,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 18,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 18,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 24,
+   "demand": 1339,
+   "capacity": 1882,
+   "health": 100,
+   "latencyMs": 178,
+   "budget": 590,
+   "score": 2365,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.49,
+   "bloat": 0.26,
+   "slowQueries": 1,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 18,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 25,
+   "demand": 1353,
+   "capacity": 1541,
+   "health": 100,
+   "latencyMs": 203,
+   "budget": 590,
+   "score": 2462,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.49,
+   "bloat": 0.26,
+   "slowQueries": 1,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 18,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 26,
+   "demand": 1328,
+   "capacity": 1538,
+   "health": 100,
+   "latencyMs": 201,
+   "budget": 590,
+   "score": 2557,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.49,
+   "bloat": 0.26,
+   "slowQueries": 1,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 18,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 27,
+   "demand": 1326,
+   "capacity": 1873,
+   "health": 100,
+   "latencyMs": 92,
+   "budget": 550,
+   "score": 2645,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.49,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 28,
+   "demand": 1374,
+   "capacity": 1870,
+   "health": 100,
+   "latencyMs": 96,
+   "budget": 550,
+   "score": 2743,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.49,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 29,
+   "demand": 1353,
+   "capacity": 1867,
+   "health": 100,
+   "latencyMs": 95,
+   "budget": 550,
+   "score": 2840,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.49,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 30,
+   "demand": 1330,
+   "capacity": 1865,
+   "health": 100,
+   "latencyMs": 93,
+   "budget": 550,
+   "score": 2935,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.49,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 31,
+   "demand": 1307,
+   "capacity": 1862,
+   "health": 100,
+   "latencyMs": 92,
+   "budget": 550,
+   "score": 3028,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.49,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 32,
+   "demand": 1357,
+   "capacity": 1859,
+   "health": 100,
+   "latencyMs": 96,
+   "budget": 550,
+   "score": 3125,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.48,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 33,
+   "demand": 1373,
+   "capacity": 1856,
+   "health": 100,
+   "latencyMs": 97,
+   "budget": 550,
+   "score": 3223,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.48,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 34,
+   "demand": 1367,
+   "capacity": 1853,
+   "health": 100,
+   "latencyMs": 97,
+   "budget": 550,
+   "score": 3321,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.48,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 35,
+   "demand": 1358,
+   "capacity": 1851,
+   "health": 100,
+   "latencyMs": 97,
+   "budget": 550,
+   "score": 3418,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.48,
+   "bloat": 0.28,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 22,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 36,
+   "demand": 1273,
+   "capacity": 1848,
+   "health": 100,
+   "latencyMs": 111,
+   "budget": 550,
+   "score": 3509,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.48,
+   "bloat": 0.56,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 24,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 37,
+   "demand": 1296,
+   "capacity": 1959,
+   "health": 100,
+   "latencyMs": 79,
+   "budget": 490,
+   "score": 3591,
+   "dropped": 0,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.48,
+   "bloat": 0.16,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 38,
+   "demand": 2821,
+   "capacity": 1956,
+   "health": 98.9,
+   "latencyMs": 235,
+   "budget": 490,
+   "score": 3630,
+   "dropped": 865,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.48,
+   "bloat": 0.16,
+   "slowQueries": 0,
+   "indexLevel": 1,
+   "log": [
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 26,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 39,
+   "demand": 2493,
+   "capacity": 2380,
+   "health": 98.9,
+   "latencyMs": 142,
+   "budget": 370,
+   "score": 3768,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.48,
+   "bloat": 0.16,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 40,
+   "demand": 2200,
+   "capacity": 2377,
+   "health": 99.1,
+   "latencyMs": 119,
+   "budget": 370,
+   "score": 3926,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.48,
+   "bloat": 0.16,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 41,
+   "demand": 1985,
+   "capacity": 2373,
+   "health": 99.3,
+   "latencyMs": 104,
+   "budget": 370,
+   "score": 4068,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.17,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 42,
+   "demand": 1874,
+   "capacity": 2370,
+   "health": 99.5,
+   "latencyMs": 98,
+   "budget": 370,
+   "score": 4203,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.17,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 43,
+   "demand": 1750,
+   "capacity": 2366,
+   "health": 99.7,
+   "latencyMs": 90,
+   "budget": 370,
+   "score": 4329,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.17,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 44,
+   "demand": 1628,
+   "capacity": 2363,
+   "health": 100,
+   "latencyMs": 83,
+   "budget": 370,
+   "score": 4446,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.17,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 45,
+   "demand": 1502,
+   "capacity": 2359,
+   "health": 100,
+   "latencyMs": 77,
+   "budget": 370,
+   "score": 4554,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.17,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 46,
+   "demand": 1422,
+   "capacity": 2356,
+   "health": 100,
+   "latencyMs": 73,
+   "budget": 370,
+   "score": 4655,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.17,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 47,
+   "demand": 1366,
+   "capacity": 2353,
+   "health": 100,
+   "latencyMs": 71,
+   "budget": 370,
+   "score": 4753,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.18,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 48,
+   "demand": 1282,
+   "capacity": 2349,
+   "health": 100,
+   "latencyMs": 67,
+   "budget": 370,
+   "score": 4844,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.18,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 49,
+   "demand": 1253,
+   "capacity": 2346,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 370,
+   "score": 4934,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.18,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 50,
+   "demand": 1226,
+   "capacity": 2342,
+   "health": 100,
+   "latencyMs": 65,
+   "budget": 370,
+   "score": 5021,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.47,
+   "bloat": 0.18,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 51,
+   "demand": 1155,
+   "capacity": 2339,
+   "health": 100,
+   "latencyMs": 62,
+   "budget": 370,
+   "score": 5104,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.46,
+   "bloat": 0.18,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 52,
+   "demand": 1013,
+   "capacity": 2335,
+   "health": 100,
+   "latencyMs": 57,
+   "budget": 370,
+   "score": 5176,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.46,
+   "bloat": 0.18,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 53,
+   "demand": 1014,
+   "capacity": 2332,
+   "health": 100,
+   "latencyMs": 57,
+   "budget": 370,
+   "score": 5249,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.46,
+   "bloat": 0.18,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 54,
+   "demand": 1049,
+   "capacity": 2328,
+   "health": 100,
+   "latencyMs": 59,
+   "budget": 370,
+   "score": 5324,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.46,
+   "bloat": 0.19,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 55,
+   "demand": 992,
+   "capacity": 2325,
+   "health": 100,
+   "latencyMs": 57,
+   "budget": 370,
+   "score": 5394,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.46,
+   "bloat": 0.19,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 56,
+   "demand": 944,
+   "capacity": 2321,
+   "health": 100,
+   "latencyMs": 55,
+   "budget": 370,
+   "score": 5462,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.46,
+   "bloat": 0.19,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 57,
+   "demand": 931,
+   "capacity": 2318,
+   "health": 100,
+   "latencyMs": 55,
+   "budget": 370,
+   "score": 5528,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.46,
+   "bloat": 0.19,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 58,
+   "demand": 961,
+   "capacity": 2314,
+   "health": 100,
+   "latencyMs": 56,
+   "budget": 370,
+   "score": 5597,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.46,
+   "bloat": 0.19,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 59,
+   "demand": 920,
+   "capacity": 2311,
+   "health": 100,
+   "latencyMs": 55,
+   "budget": 370,
+   "score": 5663,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.46,
+   "bloat": 0.19,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 60,
+   "demand": 926,
+   "capacity": 2308,
+   "health": 100,
+   "latencyMs": 55,
+   "budget": 370,
+   "score": 5729,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.45,
+   "bloat": 0.2,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 61,
+   "demand": 872,
+   "capacity": 2304,
+   "health": 100,
+   "latencyMs": 54,
+   "budget": 370,
+   "score": 5791,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.45,
+   "bloat": 0.2,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 62,
+   "demand": 919,
+   "capacity": 2301,
+   "health": 100,
+   "latencyMs": 55,
+   "budget": 370,
+   "score": 5857,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.45,
+   "bloat": 0.2,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 63,
+   "demand": 898,
+   "capacity": 2297,
+   "health": 100,
+   "latencyMs": 55,
+   "budget": 370,
+   "score": 5921,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.45,
+   "bloat": 0.2,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 64,
+   "demand": 827,
+   "capacity": 2294,
+   "health": 100,
+   "latencyMs": 53,
+   "budget": 370,
+   "score": 5980,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.45,
+   "bloat": 0.2,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 36,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  },
+  {
+   "tick": 65,
+   "demand": 838,
+   "capacity": 2290,
+   "health": 100,
+   "latencyMs": 86,
+   "budget": 370,
+   "score": 6040,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.45,
+   "bloat": 0.2,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    },
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    }
+   ]
+  },
+  {
+   "tick": 66,
+   "demand": 853,
+   "capacity": 2287,
+   "health": 100,
+   "latencyMs": 85,
+   "budget": 370,
+   "score": 6101,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.45,
+   "bloat": 0.21,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    },
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    }
+   ]
+  },
+  {
+   "tick": 67,
+   "demand": 869,
+   "capacity": 2284,
+   "health": 100,
+   "latencyMs": 85,
+   "budget": 370,
+   "score": 6163,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.45,
+   "bloat": 0.21,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    },
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    }
+   ]
+  },
+  {
+   "tick": 68,
+   "demand": 835,
+   "capacity": 2280,
+   "health": 100,
+   "latencyMs": 83,
+   "budget": 370,
+   "score": 6222,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.45,
+   "bloat": 0.21,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    },
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    }
+   ]
+  },
+  {
+   "tick": 69,
+   "demand": 791,
+   "capacity": 2277,
+   "health": 100,
+   "latencyMs": 81,
+   "budget": 370,
+   "score": 6279,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.44,
+   "bloat": 0.21,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    },
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    }
+   ]
+  },
+  {
+   "tick": 70,
+   "demand": 834,
+   "capacity": 2273,
+   "health": 100,
+   "latencyMs": 81,
+   "budget": 370,
+   "score": 6339,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.44,
+   "bloat": 0.21,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    },
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    }
+   ]
+  },
+  {
+   "tick": 71,
+   "demand": 794,
+   "capacity": 2270,
+   "health": 100,
+   "latencyMs": 79,
+   "budget": 370,
+   "score": 6395,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.44,
+   "bloat": 0.21,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    },
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 36,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    }
+   ]
+  },
+  {
+   "tick": 72,
+   "demand": 796,
+   "capacity": 2266,
+   "health": 100,
+   "latencyMs": 163,
+   "budget": 370,
+   "score": 6452,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.44,
+   "bloat": 0.22,
+   "slowQueries": 1,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    },
+    {
+     "tick": 38,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 73,
+   "demand": 855,
+   "capacity": 2263,
+   "health": 100,
+   "latencyMs": 79,
+   "budget": 330,
+   "score": 6506,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.44,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 74,
+   "demand": 855,
+   "capacity": 2260,
+   "health": 100,
+   "latencyMs": 78,
+   "budget": 330,
+   "score": 6568,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.44,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 75,
+   "demand": 784,
+   "capacity": 2256,
+   "health": 100,
+   "latencyMs": 75,
+   "budget": 330,
+   "score": 6624,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.44,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 76,
+   "demand": 799,
+   "capacity": 2253,
+   "health": 100,
+   "latencyMs": 74,
+   "budget": 330,
+   "score": 6681,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.44,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 77,
+   "demand": 816,
+   "capacity": 2249,
+   "health": 100,
+   "latencyMs": 74,
+   "budget": 330,
+   "score": 6739,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.44,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 78,
+   "demand": 846,
+   "capacity": 2246,
+   "health": 100,
+   "latencyMs": 74,
+   "budget": 330,
+   "score": 6799,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.43,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 79,
+   "demand": 822,
+   "capacity": 2243,
+   "health": 100,
+   "latencyMs": 72,
+   "budget": 330,
+   "score": 6858,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.43,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 80,
+   "demand": 831,
+   "capacity": 2239,
+   "health": 100,
+   "latencyMs": 71,
+   "budget": 330,
+   "score": 6917,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.43,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 81,
+   "demand": 867,
+   "capacity": 2236,
+   "health": 100,
+   "latencyMs": 71,
+   "budget": 330,
+   "score": 6979,
+   "dropped": 978,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.43,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 82,
+   "demand": 2377,
+   "capacity": 2232,
+   "health": 100,
+   "latencyMs": 164,
+   "budget": 330,
+   "score": 7123,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.43,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 2,
+   "log": [
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 65,
+     "kind": "incident",
+     "text": "Replica lag spiking — reads going stale"
+    }
+   ]
+  },
+  {
+   "tick": 83,
+   "demand": 2067,
+   "capacity": 2629,
+   "health": 100,
+   "latencyMs": 114,
+   "budget": 210,
+   "score": 7250,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.43,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 84,
+   "demand": 1842,
+   "capacity": 2625,
+   "health": 100,
+   "latencyMs": 101,
+   "budget": 210,
+   "score": 7382,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.43,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 85,
+   "demand": 1657,
+   "capacity": 2621,
+   "health": 100,
+   "latencyMs": 91,
+   "budget": 210,
+   "score": 7500,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.43,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 86,
+   "demand": 1563,
+   "capacity": 2617,
+   "health": 100,
+   "latencyMs": 86,
+   "budget": 210,
+   "score": 7612,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.43,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 87,
+   "demand": 1407,
+   "capacity": 2613,
+   "health": 100,
+   "latencyMs": 79,
+   "budget": 210,
+   "score": 7712,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.42,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 88,
+   "demand": 1320,
+   "capacity": 2609,
+   "health": 100,
+   "latencyMs": 74,
+   "budget": 210,
+   "score": 7807,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.42,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 89,
+   "demand": 1276,
+   "capacity": 2605,
+   "health": 100,
+   "latencyMs": 72,
+   "budget": 210,
+   "score": 7898,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.42,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 90,
+   "demand": 1249,
+   "capacity": 2601,
+   "health": 100,
+   "latencyMs": 70,
+   "budget": 210,
+   "score": 7987,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.42,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 91,
+   "demand": 1268,
+   "capacity": 2597,
+   "health": 100,
+   "latencyMs": 70,
+   "budget": 210,
+   "score": 8078,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.42,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 92,
+   "demand": 1208,
+   "capacity": 2593,
+   "health": 100,
+   "latencyMs": 67,
+   "budget": 210,
+   "score": 8164,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.42,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 93,
+   "demand": 1237,
+   "capacity": 2589,
+   "health": 100,
+   "latencyMs": 67,
+   "budget": 210,
+   "score": 8252,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.42,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 94,
+   "demand": 1232,
+   "capacity": 2585,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 210,
+   "score": 8340,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.42,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 95,
+   "demand": 1201,
+   "capacity": 2582,
+   "health": 100,
+   "latencyMs": 65,
+   "budget": 210,
+   "score": 8426,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.42,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 96,
+   "demand": 1157,
+   "capacity": 2578,
+   "health": 100,
+   "latencyMs": 63,
+   "budget": 210,
+   "score": 8509,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.41,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 97,
+   "demand": 1146,
+   "capacity": 2574,
+   "health": 100,
+   "latencyMs": 63,
+   "budget": 210,
+   "score": 8591,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.41,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 98,
+   "demand": 1202,
+   "capacity": 2570,
+   "health": 100,
+   "latencyMs": 65,
+   "budget": 210,
+   "score": 8676,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.41,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 99,
+   "demand": 1223,
+   "capacity": 2566,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 210,
+   "score": 8764,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.41,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 100,
+   "demand": 1280,
+   "capacity": 2562,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 210,
+   "score": 8855,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.41,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 101,
+   "demand": 1235,
+   "capacity": 2558,
+   "health": 100,
+   "latencyMs": 67,
+   "budget": 210,
+   "score": 8943,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.41,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 102,
+   "demand": 1271,
+   "capacity": 2554,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 210,
+   "score": 9034,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.41,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 103,
+   "demand": 1343,
+   "capacity": 2550,
+   "health": 100,
+   "latencyMs": 71,
+   "budget": 210,
+   "score": 9130,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.41,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 104,
+   "demand": 1397,
+   "capacity": 2546,
+   "health": 100,
+   "latencyMs": 74,
+   "budget": 210,
+   "score": 9230,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.41,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 105,
+   "demand": 1390,
+   "capacity": 2542,
+   "health": 100,
+   "latencyMs": 74,
+   "budget": 210,
+   "score": 9329,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.4,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 106,
+   "demand": 1434,
+   "capacity": 2538,
+   "health": 100,
+   "latencyMs": 76,
+   "budget": 210,
+   "score": 9432,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.4,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 107,
+   "demand": 1414,
+   "capacity": 2534,
+   "health": 100,
+   "latencyMs": 75,
+   "budget": 210,
+   "score": 9533,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.4,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 108,
+   "demand": 1485,
+   "capacity": 2530,
+   "health": 100,
+   "latencyMs": 78,
+   "budget": 210,
+   "score": 9639,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.4,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 109,
+   "demand": 1461,
+   "capacity": 2526,
+   "health": 100,
+   "latencyMs": 77,
+   "budget": 210,
+   "score": 9743,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.4,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 110,
+   "demand": 1508,
+   "capacity": 2523,
+   "health": 100,
+   "latencyMs": 80,
+   "budget": 210,
+   "score": 9851,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.4,
+   "bloat": 0.28,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 111,
+   "demand": 1549,
+   "capacity": 2519,
+   "health": 100,
+   "latencyMs": 82,
+   "budget": 210,
+   "score": 9961,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.4,
+   "bloat": 0.28,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 72,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 112,
+   "demand": 1527,
+   "capacity": 2515,
+   "health": 100,
+   "latencyMs": 166,
+   "budget": 210,
+   "score": 10070,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.4,
+   "bloat": 0.28,
+   "slowQueries": 1,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    },
+    {
+     "tick": 72,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 113,
+   "demand": 1573,
+   "capacity": 2511,
+   "health": 100,
+   "latencyMs": 83,
+   "budget": 170,
+   "score": 10176,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.4,
+   "bloat": 0.28,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 114,
+   "demand": 1619,
+   "capacity": 2507,
+   "health": 100,
+   "latencyMs": 86,
+   "budget": 170,
+   "score": 10292,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.39,
+   "bloat": 0.28,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 115,
+   "demand": 1593,
+   "capacity": 2503,
+   "health": 100,
+   "latencyMs": 85,
+   "budget": 170,
+   "score": 10406,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.39,
+   "bloat": 0.28,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 116,
+   "demand": 1581,
+   "capacity": 2499,
+   "health": 100,
+   "latencyMs": 84,
+   "budget": 170,
+   "score": 10518,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.39,
+   "bloat": 0.29,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 117,
+   "demand": 1596,
+   "capacity": 2495,
+   "health": 100,
+   "latencyMs": 85,
+   "budget": 170,
+   "score": 10632,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.39,
+   "bloat": 0.29,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 118,
+   "demand": 1625,
+   "capacity": 2491,
+   "health": 100,
+   "latencyMs": 87,
+   "budget": 170,
+   "score": 10749,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.39,
+   "bloat": 0.29,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 119,
+   "demand": 1663,
+   "capacity": 2488,
+   "health": 100,
+   "latencyMs": 89,
+   "budget": 170,
+   "score": 10867,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.39,
+   "bloat": 0.29,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 120,
+   "demand": 1695,
+   "capacity": 2484,
+   "health": 100,
+   "latencyMs": 91,
+   "budget": 170,
+   "score": 10988,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.39,
+   "bloat": 0.29,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 121,
+   "demand": 1652,
+   "capacity": 2480,
+   "health": 100,
+   "latencyMs": 89,
+   "budget": 170,
+   "score": 11106,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.39,
+   "bloat": 0.29,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 122,
+   "demand": 1690,
+   "capacity": 2476,
+   "health": 100,
+   "latencyMs": 91,
+   "budget": 170,
+   "score": 11227,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.39,
+   "bloat": 0.3,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 123,
+   "demand": 1694,
+   "capacity": 2472,
+   "health": 100,
+   "latencyMs": 92,
+   "budget": 170,
+   "score": 11348,
+   "dropped": 1123,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.38,
+   "bloat": 0.3,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 124,
+   "demand": 3197,
+   "capacity": 2468,
+   "health": 99.6,
+   "latencyMs": 207,
+   "budget": 170,
+   "score": 11442,
+   "dropped": 1852,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.38,
+   "bloat": 0.3,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 125,
+   "demand": 2892,
+   "capacity": 2464,
+   "health": 99.6,
+   "latencyMs": 178,
+   "budget": 170,
+   "score": 11570,
+   "dropped": 2280,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.38,
+   "bloat": 0.3,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 126,
+   "demand": 2675,
+   "capacity": 2460,
+   "health": 99.6,
+   "latencyMs": 160,
+   "budget": 170,
+   "score": 11722,
+   "dropped": 2495,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.38,
+   "bloat": 0.3,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 127,
+   "demand": 2488,
+   "capacity": 2457,
+   "health": 99.8,
+   "latencyMs": 145,
+   "budget": 170,
+   "score": 11895,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.38,
+   "bloat": 0.3,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 128,
+   "demand": 2346,
+   "capacity": 2453,
+   "health": 100,
+   "latencyMs": 135,
+   "budget": 170,
+   "score": 12063,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.38,
+   "bloat": 0.3,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 82,
+     "kind": "action",
+     "text": "Add Index (−$120)"
+    }
+   ]
+  },
+  {
+   "tick": 129,
+   "demand": 2177,
+   "capacity": 2449,
+   "health": 100,
+   "latencyMs": 208,
+   "budget": 170,
+   "score": 12219,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.38,
+   "bloat": 0.31,
+   "slowQueries": 1,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 112,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 130,
+   "demand": 2149,
+   "capacity": 2445,
+   "health": 100,
+   "latencyMs": 121,
+   "budget": 130,
+   "score": 12366,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.38,
+   "bloat": 0.31,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 131,
+   "demand": 2061,
+   "capacity": 2441,
+   "health": 100,
+   "latencyMs": 116,
+   "budget": 130,
+   "score": 12513,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.38,
+   "bloat": 0.31,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 132,
+   "demand": 1960,
+   "capacity": 2437,
+   "health": 100,
+   "latencyMs": 110,
+   "budget": 130,
+   "score": 12653,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.37,
+   "bloat": 0.31,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 133,
+   "demand": 1933,
+   "capacity": 2433,
+   "health": 100,
+   "latencyMs": 108,
+   "budget": 130,
+   "score": 12791,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.37,
+   "bloat": 0.31,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 134,
+   "demand": 1845,
+   "capacity": 2430,
+   "health": 100,
+   "latencyMs": 103,
+   "budget": 130,
+   "score": 12923,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.37,
+   "bloat": 0.31,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 135,
+   "demand": 1834,
+   "capacity": 2426,
+   "health": 100,
+   "latencyMs": 103,
+   "budget": 130,
+   "score": 13054,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.37,
+   "bloat": 0.32,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 136,
+   "demand": 1744,
+   "capacity": 2422,
+   "health": 100,
+   "latencyMs": 98,
+   "budget": 130,
+   "score": 13178,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.37,
+   "bloat": 0.32,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 137,
+   "demand": 1772,
+   "capacity": 2418,
+   "health": 100,
+   "latencyMs": 100,
+   "budget": 130,
+   "score": 13305,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.37,
+   "bloat": 0.32,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 138,
+   "demand": 1681,
+   "capacity": 2414,
+   "health": 100,
+   "latencyMs": 95,
+   "budget": 130,
+   "score": 13425,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.37,
+   "bloat": 0.32,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 139,
+   "demand": 1670,
+   "capacity": 2411,
+   "health": 100,
+   "latencyMs": 95,
+   "budget": 130,
+   "score": 13544,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.37,
+   "bloat": 0.32,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 140,
+   "demand": 1600,
+   "capacity": 2407,
+   "health": 100,
+   "latencyMs": 91,
+   "budget": 130,
+   "score": 13659,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.37,
+   "bloat": 0.32,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 141,
+   "demand": 1578,
+   "capacity": 2403,
+   "health": 100,
+   "latencyMs": 90,
+   "budget": 130,
+   "score": 13771,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.33,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 142,
+   "demand": 1578,
+   "capacity": 2399,
+   "health": 100,
+   "latencyMs": 90,
+   "budget": 130,
+   "score": 13884,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.33,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 143,
+   "demand": 1599,
+   "capacity": 2395,
+   "health": 100,
+   "latencyMs": 92,
+   "budget": 130,
+   "score": 13998,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.33,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 112,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 144,
+   "demand": 1610,
+   "capacity": 2391,
+   "health": 100,
+   "latencyMs": 112,
+   "budget": 130,
+   "score": 14113,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.61,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    },
+    {
+     "tick": 129,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    }
+   ]
+  },
+  {
+   "tick": 145,
+   "demand": 1536,
+   "capacity": 2539,
+   "health": 100,
+   "latencyMs": 76,
+   "budget": 70,
+   "score": 14213,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.21,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 146,
+   "demand": 1563,
+   "capacity": 2535,
+   "health": 100,
+   "latencyMs": 77,
+   "budget": 70,
+   "score": 14325,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.21,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 147,
+   "demand": 1488,
+   "capacity": 2531,
+   "health": 100,
+   "latencyMs": 74,
+   "budget": 70,
+   "score": 14431,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 148,
+   "demand": 1537,
+   "capacity": 2527,
+   "health": 100,
+   "latencyMs": 77,
+   "budget": 70,
+   "score": 14541,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 149,
+   "demand": 1480,
+   "capacity": 2523,
+   "health": 100,
+   "latencyMs": 74,
+   "budget": 70,
+   "score": 14646,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 150,
+   "demand": 1499,
+   "capacity": 2520,
+   "health": 100,
+   "latencyMs": 75,
+   "budget": 70,
+   "score": 14753,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.36,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 151,
+   "demand": 1447,
+   "capacity": 2516,
+   "health": 100,
+   "latencyMs": 73,
+   "budget": 70,
+   "score": 14857,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.35,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 152,
+   "demand": 1405,
+   "capacity": 2512,
+   "health": 100,
+   "latencyMs": 72,
+   "budget": 70,
+   "score": 14957,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.35,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 153,
+   "demand": 1426,
+   "capacity": 2508,
+   "health": 100,
+   "latencyMs": 73,
+   "budget": 70,
+   "score": 15059,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.35,
+   "bloat": 0.22,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 154,
+   "demand": 1402,
+   "capacity": 2504,
+   "health": 100,
+   "latencyMs": 72,
+   "budget": 70,
+   "score": 15159,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.35,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 155,
+   "demand": 1371,
+   "capacity": 2500,
+   "health": 100,
+   "latencyMs": 71,
+   "budget": 70,
+   "score": 15257,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.35,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 156,
+   "demand": 1393,
+   "capacity": 2496,
+   "health": 100,
+   "latencyMs": 72,
+   "budget": 70,
+   "score": 15357,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.35,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 157,
+   "demand": 1315,
+   "capacity": 2492,
+   "health": 100,
+   "latencyMs": 69,
+   "budget": 70,
+   "score": 15450,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.35,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 158,
+   "demand": 1330,
+   "capacity": 2488,
+   "health": 100,
+   "latencyMs": 70,
+   "budget": 70,
+   "score": 15545,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.35,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 159,
+   "demand": 1289,
+   "capacity": 2485,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 70,
+   "score": 15638,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.35,
+   "bloat": 0.23,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 160,
+   "demand": 1267,
+   "capacity": 2481,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 70,
+   "score": 15728,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.34,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 161,
+   "demand": 1261,
+   "capacity": 2477,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 70,
+   "score": 15818,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.34,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 162,
+   "demand": 1258,
+   "capacity": 2473,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 70,
+   "score": 15908,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.34,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 163,
+   "demand": 1252,
+   "capacity": 2469,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 70,
+   "score": 15997,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.34,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 164,
+   "demand": 1247,
+   "capacity": 2465,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 70,
+   "score": 16086,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.34,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 165,
+   "demand": 1199,
+   "capacity": 2461,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 70,
+   "score": 16172,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.34,
+   "bloat": 0.24,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 166,
+   "demand": 1207,
+   "capacity": 2458,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 70,
+   "score": 16258,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.34,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 167,
+   "demand": 1212,
+   "capacity": 2454,
+   "health": 100,
+   "latencyMs": 67,
+   "budget": 70,
+   "score": 16345,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.34,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 168,
+   "demand": 1214,
+   "capacity": 2450,
+   "health": 100,
+   "latencyMs": 67,
+   "budget": 70,
+   "score": 16432,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.34,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 169,
+   "demand": 1158,
+   "capacity": 2446,
+   "health": 100,
+   "latencyMs": 65,
+   "budget": 70,
+   "score": 16514,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.33,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 170,
+   "demand": 1217,
+   "capacity": 2442,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 70,
+   "score": 16601,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.33,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 171,
+   "demand": 1174,
+   "capacity": 2438,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 70,
+   "score": 16685,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.33,
+   "bloat": 0.25,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 172,
+   "demand": 1174,
+   "capacity": 2434,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 70,
+   "score": 16769,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.33,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 173,
+   "demand": 1189,
+   "capacity": 2431,
+   "health": 100,
+   "latencyMs": 67,
+   "budget": 70,
+   "score": 16854,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.33,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 174,
+   "demand": 1168,
+   "capacity": 2427,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 70,
+   "score": 16937,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.33,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 175,
+   "demand": 1195,
+   "capacity": 2423,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 70,
+   "score": 17023,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.33,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 176,
+   "demand": 1137,
+   "capacity": 2419,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 70,
+   "score": 17104,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.33,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 177,
+   "demand": 1146,
+   "capacity": 2415,
+   "health": 100,
+   "latencyMs": 66,
+   "budget": 70,
+   "score": 17186,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.33,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 178,
+   "demand": 1177,
+   "capacity": 2412,
+   "health": 100,
+   "latencyMs": 68,
+   "budget": 70,
+   "score": 17270,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.32,
+   "bloat": 0.26,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 179,
+   "demand": 1226,
+   "capacity": 2408,
+   "health": 100,
+   "latencyMs": 70,
+   "budget": 70,
+   "score": 17357,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.32,
+   "bloat": 0.27,
+   "slowQueries": 0,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    },
+    {
+     "tick": 129,
+     "kind": "action",
+     "text": "Kill Slow Query (−$40)"
+    }
+   ]
+  },
+  {
+   "tick": 180,
+   "demand": 1167,
+   "capacity": 2404,
+   "health": 100,
+   "latencyMs": 153,
+   "budget": 70,
+   "score": 17441,
+   "dropped": 2526,
+   "replicas": 1,
+   "nodeDown": false,
+   "cacheHit": 0.32,
+   "bloat": 0.27,
+   "slowQueries": 1,
+   "indexLevel": 3,
+   "log": [
+    {
+     "tick": 180,
+     "kind": "incident",
+     "text": "Runaway report query is holding locks"
+    },
+    {
+     "tick": 144,
+     "kind": "action",
+     "text": "Vacuum / Analyze (−$60)"
+    },
+    {
+     "tick": 144,
+     "kind": "incident",
+     "text": "Dead tuples piling up — table bloat rising"
+    }
+   ]
+  }
+ ]
+}

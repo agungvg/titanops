@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-12-26T01:20:51.038Z",
+  "engine": "src/engine.js (same file the browser loads)",
+  "totalRuns": 600,
+  "wallMs": 187,
+  "rows": [
+    {
+      "scenario": "claim-storm",
+      "operator": "bot",
+      "runs": 100,
+      "avgUptime": 0.9255,
+      "avgScore": 13537,
+      "avgHealth": 59.5,
+      "avgDropped": 15171,
+      "avgSpent": 843,
+      "avgIncidents": 7.1
+    },
+    {
+      "scenario": "claim-storm",
+      "operator": "idle",
+      "runs": 100,
+      "avgUptime": 0.7116,
+      "avgScore": 2575,
+      "avgHealth": 0,
+      "avgDropped": 33614,
+      "avgSpent": 0,
+      "avgIncidents": 3.8
+    },
+    {
+      "scenario": "harvest-rush",
+      "operator": "bot",
+      "runs": 100,
+      "avgUptime": 0.9307,
+      "avgScore": 11593,
+      "avgHealth": 60.3,
+      "avgDropped": 11732,
+      "avgSpent": 765,
+      "avgIncidents": 7.1
+    },
+    {
+      "scenario": "harvest-rush",
+      "operator": "idle",
+      "runs": 100,
+      "avgUptime": 0.7538,
+      "avgScore": 3412,
+      "avgHealth": 0.9,
+      "avgDropped": 27893,
+      "avgSpent": 0,
+      "avgIncidents": 4.5
+    },
+    {
+      "scenario": "black-friday",
+      "operator": "bot",
+      "runs": 100,
+      "avgUptime": 0.9232,
+      "avgScore": 17141,
+      "avgHealth": 62.7,
+      "avgDropped": 20371,
+      "avgSpent": 1004,
+      "avgIncidents": 7.1
+    },
+    {
+      "scenario": "black-friday",
+      "operator": "idle",
+      "runs": 100,
+      "avgUptime": 0.6266,
+      "avgScore": 921,
+      "avgHealth": 0,
+      "avgDropped": 42057,
+      "avgSpent": 0,
+      "avgIncidents": 2.7
+    }
+  ]
+}

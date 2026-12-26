@@ -1,0 +1,1 @@
+{"description":"TitanOps — keep the database alive. A playable database/DevOps survival game for HackTitan.","license":"MIT","name":"titanops","private":true,"scripts":{"evidence":"node scripts/evidence.js","serve":"python3 -m http.server 4173","test":"node --test test/engine.test.js"},"type":"module","version":"1.0.0"}

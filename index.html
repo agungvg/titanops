@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TitanOps — Keep the Database Alive</title>
+<meta name="description" content="A 90-second playable database/DevOps survival game. Indexes, replicas, cache, vacuum, failover — under a real traffic storm. Built for HackTitan (IWU, Devpost).">
+<link rel="icon" href="assets/logo.png">
+<style>
+:root{
+  --ink:#0b1220; --panel:#111a2e; --panel2:#0e1626; --line:#22314f;
+  --amber:#ffb224; --amber2:#ff8a00; --teal:#2dd4a7; --red:#ff4d5e; --blue:#4da3ff;
+  --text:#eef3fb; --muted:#93a4c0; --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  --sans:-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--text);font-family:var(--sans);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle at 1px 1px,#1c2a47 1px,transparent 0);background-size:34px 34px;opacity:.5}
+a{color:var(--amber)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+header{display:flex;align-items:center;gap:14px;padding:18px 0}
+header img{width:44px;height:44px;border-radius:10px}
+.brand{font-weight:900;letter-spacing:.14em;font-size:19px}
+.brand span{color:var(--amber)}
+.tag{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.08em}
+.head-right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.pill{font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--muted)}
+.pill b{color:var(--teal)}
+button{font-family:inherit;cursor:pointer}
+.hero{padding:26px 0 8px}
+.kicker{font-family:var(--mono);color:var(--amber);letter-spacing:.28em;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(44px,8.5vw,96px);line-height:.95;font-weight:900;letter-spacing:-.02em;margin:12px 0}
+h1 .alive{color:var(--amber);text-shadow:0 0 34px rgba(255,178,36,.35)}
+.sub{color:var(--muted);font-size:clamp(15px,2.2vw,19px);max-width:720px;line-height:1.55}
+.sub b{color:var(--text)}
+.proof{display:flex;gap:28px;flex-wrap:wrap;margin:22px 0 6px}
+.proof div b{display:block;font-size:30px;font-variant-numeric:tabular-nums}
+.proof div span{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.proof .amber b{color:var(--amber)} .proof .teal b{color:var(--teal)} .proof .red b{color:var(--red)}
+/* console */
+.console{margin:26px 0 10px;background:linear-gradient(180deg,var(--panel),var(--panel2));
+  border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.console.shake{animation:shake .35s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}55%{transform:translateX(6px)}80%{transform:translateX(-3px)}}
+.console-bar{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.dot{width:11px;height:11px;border-radius:50%}
+.scenarios{display:flex;gap:8px;flex-wrap:wrap;margin-left:6px}
+.scen{background:#0a1322;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;transition:.2s}
+.scen:hover{border-color:var(--amber);color:var(--text)}
+.scen.on{background:var(--amber);color:#1a1200;border-color:var(--amber)}
+.clock{margin-left:auto;font-family:var(--mono);font-size:14px;color:var(--muted)}
+.clock b{color:var(--text);font-size:19px}
+.stage{display:grid;grid-template-columns:1.55fr 1fr;gap:0}
+.stage-left{padding:16px;border-right:1px solid var(--line)}
+#cluster{width:100%;height:300px;display:block;background:#081020;border:1px solid #16233d;border-radius:14px}
+#chart{width:100%;height:92px;display:block;margin-top:12px;background:#081020;border:1px solid #16233d;border-radius:14px}
+.story{margin-top:12px;color:var(--muted);font-size:14px;line-height:1.55}
+.story b{color:var(--amber)}
+.stage-right{padding:16px;display:flex;flex-direction:column;gap:12px}
+.gauges{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gauge{background:#0a1322;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.gauge span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;display:block}
+.gauge b{font-size:23px;font-variant-numeric:tabular-nums}
+.gauge small{color:var(--muted);font-family:var(--mono);font-size:11px}
+.bar{height:7px;background:#16233d;border-radius:99px;margin-top:7px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;transition:width .45s cubic-bezier(.22,1,.36,1),background .3s}
+.healthbar i{background:var(--teal)} .loadbar i{background:var(--blue)}
+.alert{display:none;background:rgba(255,77,94,.13);border:1px solid var(--red);color:#ffb3ba;
+  border-radius:12px;padding:11px 13px;font-weight:800;font-size:14px;animation:pulse 1s infinite}
+.alert.show{display:block}
+@keyframes pulse{50%{box-shadow:0 0 0 5px rgba(255,77,94,.14)}}
+.log{background:#070e1c;border:1px solid var(--line);border-radius:12px;padding:11px 13px;
+  font-family:var(--mono);font-size:12px;line-height:1.75;height:132px;overflow:hidden;color:var(--muted)}
+.log .incident{color:#ff8f9a}.log .action{color:var(--teal)}.log .sys{color:var(--amber)}
+.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:16px;border-top:1px solid var(--line)}
+.act{position:relative;background:#0d1830;border:1px solid var(--line);color:var(--text);border-radius:14px;
+  padding:13px 12px;text-align:left;transition:transform .15s,border-color .15s,background .15s;overflow:hidden}
+.act:hover:not(:disabled){border-color:var(--amber);transform:translateY(-2px)}
+.act:active:not(:disabled){transform:scale(.97)}
+.act:disabled{opacity:.42;cursor:not-allowed}
+.act .ic{font-size:20px;color:var(--amber)}
+.act b{display:block;font-size:15px;margin:3px 0 2px}
+.act small{color:var(--muted);font-family:var(--mono);font-size:11px}
+.act .cd{position:absolute;left:0;bottom:0;height:3px;background:var(--amber);width:0}
+.act.urgent{border-color:var(--red);background:rgba(255,77,94,.12)}
+.cta-row{display:flex;gap:12px;padding:0 16px 18px;flex-wrap:wrap;align-items:center}
+.start{background:var(--amber);color:#1a1200;border:0;border-radius:999px;padding:15px 30px;
+  font-size:17px;font-weight:900;box-shadow:0 0 0 0 rgba(255,178,36,.5);animation:ring 2.2s infinite;transition:transform .15s}
+.start:hover{transform:translateY(-2px) scale(1.02)}
+@keyframes ring{70%{box-shadow:0 0 0 16px rgba(255,178,36,0)}100%{box-shadow:0 0 0 0 rgba(255,178,36,0)}}
+.ghost{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:13px 20px;font-weight:700}
+.ghost:hover{color:var(--text);border-color:var(--amber)}
+.result{display:none;margin:0 16px 18px;border:1px solid var(--amber);border-radius:16px;padding:18px;
+  background:rgba(255,178,36,.07)}
+.result.show{display:block;animation:rise .5s cubic-bezier(.22,1,.36,1)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.result h3{font-size:28px}
+.result p{color:var(--muted);margin:6px 0 12px;line-height:1.55}
+section{padding:52px 0 8px}
+.sec-k{font-family:var(--mono);color:var(--amber);letter-spacing:.26em;font-size:11px;text-transform:uppercase}
+h2{font-size:clamp(28px,4.6vw,44px);font-weight:900;letter-spacing:-.01em;margin:10px 0 14px}
+.lead{color:var(--muted);line-height:1.65;max-width:760px}
+table{width:100%;border-collapse:collapse;margin-top:22px;font-size:14.5px}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+  text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:13px 12px;border-bottom:1px solid #16233d;vertical-align:top;line-height:1.55;color:#c9d6ec}
+td:first-child{color:var(--text);font-weight:800;white-space:nowrap}
+td code{font-family:var(--mono);color:var(--teal);font-size:12.5px}
+.ev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.ev{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.ev h4{font-size:17px;margin-bottom:4px}.ev .tag2{font-family:var(--mono);font-size:11px;color:var(--amber)}
+.ev .big{font-size:38px;font-weight:900;margin:12px 0 2px;font-variant-numeric:tabular-nums}
+.ev p{color:var(--muted);font-size:13.5px;line-height:1.6}
+.ev .vs{color:var(--red);font-weight:800}
+.arch{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.arch div{border-left:3px solid var(--amber);padding:4px 0 4px 16px}
+.arch b{display:block;margin-bottom:5px}
+.arch p{color:var(--muted);font-size:14px;line-height:1.6}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+footer{padding:56px 0 40px;color:var(--muted);font-size:13px;line-height:1.7;border-top:1px solid var(--line);margin-top:56px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:50}
+@media(max-width:860px){
+  .stage{grid-template-columns:1fr}.stage-left{border-right:0;border-bottom:1px solid var(--line)}
+  .actions{grid-template-columns:1fr 1fr}.ev-grid,.arch{grid-template-columns:1fr}
+  #cluster{height:230px} td:first-child{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div class="wrap">
+<header>
+  <img src="assets/logo.png" alt="TitanOps logo">
+  <div><div class="brand">TITAN<span>OPS</span></div><div class="tag">DATABASE SURVIVAL · HACKTITAN</div></div>
+  <div class="head-right">
+    <span class="pill">engine <b>deterministic</b></span>
+    <span class="pill">tests <b>7/7</b></span>
+    <button class="ghost" id="soundBtn" style="padding:8px 14px">🔇 sound</button>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="kicker">You are the on-call. The storm is already here.</div>
+  <h1>KEEP IT<br><span class="alive">ALIVE.</span></h1>
+  <p class="sub">90 seconds. One primary database. A traffic wave that does not care about your feelings.
+  Spend a real ops budget on <b>indexes, replicas, cache, vacuum and failover</b> — the same levers a
+  production DBA pulls — and learn why each one works by watching the cluster live or die.</p>
+  <div class="proof">
+    <div class="amber"><b data-count="600">0</b><span>evidence runs</span></div>
+    <div class="teal"><b><span data-count="93">0</span>%</b><span>uptime, operated</span></div>
+    <div class="red"><b><span data-count="0">0</span></b><span>health, left idle</span></div>
+    <div><b><span data-count="90">0</span>s</b><span>one run, guest mode</span></div>
+  </div>
+</div>
+
+<div class="console" id="console">
+  <div class="console-bar">
+    <span class="dot" style="background:#ff4d5e"></span><span class="dot" style="background:#ffb224"></span><span class="dot" style="background:#2dd4a7"></span>
+    <div class="scenarios" id="scenarios"></div>
+    <div class="clock">T−<b id="clock">90</b>s · score <b id="score">0</b></div>
+  </div>
+  <div class="stage">
+    <div class="stage-left">
+      <canvas id="cluster" width="760" height="300"></canvas>
+      <canvas id="chart" width="760" height="92"></canvas>
+      <p class="story" id="story"></p>
+    </div>
+    <div class="stage-right">
+      <div class="alert" id="alert">⚠ PRIMARY NODE DOWN — fail over now</div>
+      <div class="gauges">
+        <div class="gauge"><span>Cluster health</span><b id="gHealth">100</b><small> /100</small>
+          <div class="bar healthbar"><i id="healthBar" style="width:100%"></i></div></div>
+        <div class="gauge"><span>Budget left</span><b id="gBudget">$900</b><small> ops</small>
+          <div class="bar loadbar"><i id="budgetBar" style="width:100%"></i></div></div>
+        <div class="gauge"><span>Demand</span><b id="gDemand">—</b><small> qps</small></div>
+        <div class="gauge"><span>Capacity</span><b id="gCap">—</b><small> qps</small></div>
+        <div class="gauge"><span>p95 latency</span><b id="gLat">—</b><small> ms</small></div>
+        <div class="gauge"><span>Dropped</span><b id="gDrop">0</b><small> queries</small></div>
+      </div>
+      <div class="log" id="log"><div class="sys">› cluster provisioned: 1 primary, 1 replica, cold cache, no indexes. Good luck.</div></div>
+    </div>
+  </div>
+  <div class="actions" id="actions"></div>
+  <div class="cta-row">
+    <button class="start" id="startBtn">▶ Start the storm</button>
+    <button class="ghost" id="botBtn">Watch the operator bot</button>
+    <span class="tag" id="hint">pick a scenario, then start — actions unlock live</span>
+  </div>
+  <div class="result" id="result"></div>
+</div>
+
+<section class="reveal">
+  <div class="sec-k">01 · Every button is a real operation</div>
+  <h2>No fake buttons. Real DBA levers.</h2>
+  <p class="lead">Beginner-friendly does not mean pretend. Each action is modelled on the production
+  operation it names, with its real trade-off — replicas add lag, indexes tax writes, a cold cache
+  after a deploy is a self-inflicted outage.</p>
+  <table>
+    <tr><th>Action</th><th>What it does in TitanOps</th><th>Production twin</th></tr>
+    <tr><td>⌗ Add Index</td><td>Capacity +28% per level, latency falls</td><td><code>CREATE INDEX CONCURRENTLY</code> — B-tree lookup instead of full table scan</td></tr>
+    <tr><td>⧉ Add Replica</td><td>Capacity +55%, replication lag rises</td><td>Streaming read replica; writes still hit the primary</td></tr>
+    <tr><td>♨ Warm Cache</td><td>Hit rate +34%, repeat reads skip disk</td><td>Redis / buffer-pool warming after a deploy flush</td></tr>
+    <tr><td>✦ Vacuum</td><td>Bloat −40%, scans speed back up</td><td><code>VACUUM ANALYZE</code> — reclaim dead tuples, refresh planner stats</td></tr>
+    <tr><td>✕ Kill Slow Query</td><td>Removes one lock-holding runaway</td><td><code>pg_stat_activity</code> → <code>pg_terminate_backend(pid)</code></td></tr>
+    <tr><td>⇄ Fail Over</td><td>Promotes a replica, restores the primary</td><td>Patroni / RDS Multi-AZ promotion with fencing against split-brain</td></tr>
+  </table>
+</section>
+
+<section class="reveal">
+  <div class="sec-k">02 · Evidence, not vibes</div>
+  <h2>600 runs. Operated vs abandoned.</h2>
+  <p class="lead">The exact engine file your browser loads (<code style="font-family:var(--mono);color:var(--teal)">src/engine.js</code>)
+  was run headlessly: 100 seeds × 3 scenarios, once with an operator bot reacting to incidents,
+  once left completely idle. Reproduce it with <code style="font-family:var(--mono);color:var(--teal)">npm run evidence</code>.</p>
+  <div class="ev-grid" id="evGrid"><div class="ev"><p>Loading evidence.json…</p></div></div>
+</section>
+
+<section class="reveal">
+  <div class="sec-k">03 · How it is built</div>
+  <h2>One engine. Three runtimes.</h2>
+  <div class="arch">
+    <div><b>Pure simulation core</b><p>Seeded RNG, demand waves, incident dice, capacity model. No DOM, no dependencies — the same file runs in your browser, in <code>node --test</code>, and in the evidence bot.</p></div>
+    <div><b>Deterministic by seed</b><p>Same seed + same actions = identical run. That makes scores comparable, bugs reproducible, and the 600-run evidence table honest.</p></div>
+    <div><b>Zero-install play</b><p>Static HTML/CSS/JS. No wallet, no signup, no build step. Guest mode, playable in 10 seconds on a phone — the demo is the product.</p></div>
+  </div>
+</section>
+
+<footer>
+  TitanOps — built for <b>HackTitan</b> (IWU, Devpost, 2–4 Feb 2027 · Databases &amp; DevOps · $10,000 in prizes:
+  $5,000 cash × 2 winners, sponsors State Farm &amp; Growmark). Scenario stories are fictional composites;
+  TitanOps is not affiliated with the sponsors. Engine tests: <span style="font-family:var(--mono)">npm test</span> (7/7) ·
+  Evidence: <span style="font-family:var(--mono)">npm run evidence</span>.
+</footer>
+</div>
+
+<script type="module">
+import { createRun, step, applyAction, ACTIONS, SCENARIOS, grade, botMove, RUN_TICKS } from "./src/engine.js";
+const $ = id => document.getElementById(id);
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let scenarioId = "claim-storm", run = createRun(scenarioId, (Math.random()*1e9)|0);
+let timer = null, botMode = false, soundOn = false, audio = null, packets = [];
+
+function beep(f, d=.09, type="sine", g=.05){
+  if(!soundOn) return;
+  audio ??= new (window.AudioContext||window.webkitAudioContext)();
+  const o=audio.createOscillator(), v=audio.createGain();
+  o.type=type; o.frequency.value=f; v.gain.value=g;
+  o.connect(v).connect(audio.destination); o.start();
+  v.gain.exponentialRampToValueAtTime(.0001, audio.currentTime+d); o.stop(audio.currentTime+d);
+}
+$("soundBtn").onclick = e => { soundOn=!soundOn; e.target.textContent = soundOn?"🔊 sound":"🔇 sound"; if(soundOn) beep(660); };
+
+// scenario pills
+for (const sc of Object.values(SCENARIOS)) {
+  const b=document.createElement("button");
+  b.className="scen"+(sc.id===scenarioId?" on":""); b.textContent=sc.name; b.dataset.id=sc.id;
+  b.onclick=()=>{ scenarioId=sc.id; document.querySelectorAll(".scen").forEach(x=>x.classList.toggle("on",x.dataset.id===scenarioId)); reset(); };
+  $("scenarios").appendChild(b);
+}
+// action deck
+for (const a of Object.values(ACTIONS)) {
+  const b=document.createElement("button");
+  b.className="act"; b.id="act-"+a.id; b.disabled=true; b.title=a.lesson;
+  b.innerHTML=`<span class="ic">${a.icon}</span><b>${a.name}</b><small>$${a.cost} · cooldown ${a.cooldown/2}s</small><span class="cd"></span>`;
+  b.onclick=()=>{ const r=applyAction(run,a.id); if(r.ok){beep(520,.08,"triangle"); render();} else beep(160,.12,"square",.04); };
+  $("actions").appendChild(b);
+}
+
+function reset(){
+  clearInterval(timer); timer=null; botMode=false;
+  run=createRun(scenarioId,(Math.random()*1e9)|0); packets=[];
+  $("result").className="result"; $("alert").className="alert";
+  $("startBtn").textContent="▶ Start the storm"; $("hint").textContent="pick a scenario, then start — actions unlock live";
+  $("story").innerHTML=`<b>${run.scenario.tag}.</b> ${run.scenario.story}`;
+  $("log").innerHTML=`<div class="sys">› cluster provisioned: 1 primary, 1 replica, cold cache, no indexes. Budget $${run.budget}. Good luck.</div>`;
+  document.querySelectorAll(".act").forEach(b=>b.disabled=true);
+  render(); drawCluster(); drawChart();
+}
+
+function start(bot){
+  reset(); botMode=bot;
+  document.querySelectorAll(".act").forEach(b=>b.disabled=bot);
+  $("startBtn").textContent="↻ Restart run";
+  $("hint").textContent = bot ? "operator bot is on-call — watch it react" : "you are on-call — spend before the wave peaks";
+  beep(440,.12,"triangle");
+  timer=setInterval(()=>{
+    const before=run.incidents;
+    if(botMode) botMove(run);
+    step(run);
+    if(run.incidents>before){ beep(196,.2,"sawtooth",.05);
+      if(!reduced){ $("console").classList.remove("shake"); void $("console").offsetWidth; $("console").classList.add("shake"); } }
+    spawnPackets(); render(); drawCluster(); drawChart();
+    if(run.done) finish();
+  }, 500);
+}
+$("startBtn").onclick=()=>start(false);
+$("botBtn").onclick=()=>start(true);
+
+function finish(){
+  clearInterval(timer); timer=null;
+  document.querySelectorAll(".act").forEach(b=>b.disabled=true);
+  const uptime=(run.served/Math.max(1,run.served+run.dropped)*100).toFixed(1);
+  const g=grade(run);
+  $("result").innerHTML=`<h3>${g} · ${run.score.toLocaleString()} pts</h3>
+    <p>${uptime}% of ${ (run.served+run.dropped).toLocaleString() } queries served · ${run.dropped.toLocaleString()} dropped ·
+    $${run.spent} spent of $${run.scenario.budget} · ${run.incidents} incidents · ${run.actionsTaken} actions.
+    ${run.health<=0?"The cluster flatlined — fail over faster next run.":"The cluster is still breathing. Screenshot it, or run it back for an S."}</p>
+    <button class="start" id="shareBtn">⬇ Download score card (PNG)</button>
+    <button class="ghost" onclick="document.getElementById('startBtn').click()">Run it again</button>`;
+  $("result").className="result show";
+  $("shareBtn").onclick=shareCard;
+  if(/^[SA]/.test(g)){ beep(784,.25,"triangle",.06); confetti(); }
+}
+
+function shareCard(){
+  const c=document.createElement("canvas"); c.width=1200; c.height=630;
+  const x=c.getContext("2d");
+  x.fillStyle="#0b1220"; x.fillRect(0,0,1200,630);
+  x.fillStyle="#ffb224"; x.fillRect(0,0,1200,10);
+  x.fillStyle="#93a4c0"; x.font="700 30px monospace"; x.fillText("TITANOPS · "+run.scenario.name.toUpperCase(),64,110);
+  x.fillStyle="#eef3fb"; x.font="900 120px sans-serif"; x.fillText(grade(run).split(" —")[0]+"  "+run.score.toLocaleString()+" pts",64,260);
+  x.font="400 38px sans-serif"; x.fillStyle="#c9d6ec";
+  const up=(run.served/Math.max(1,run.served+run.dropped)*100).toFixed(1);
+  x.fillText(`${up}% uptime · ${run.dropped.toLocaleString()} dropped · $${run.spent} spent`,64,350);
+  x.fillText(`${run.incidents} incidents survived · health ${Math.round(run.health)}/100`,64,415);
+  x.fillStyle="#ffb224"; x.font="900 44px sans-serif"; x.fillText("KEEP IT ALIVE.",64,540);
+  const a=document.createElement("a"); a.download="titanops-score.png"; a.href=c.toDataURL("image/png"); a.click();
+}
+
+function render(){
+  $("clock").textContent=Math.max(0,Math.ceil((RUN_TICKS-run.tick)/2));
+  $("score").textContent=run.score.toLocaleString();
+  $("gHealth").textContent=Math.round(run.health);
+  $("healthBar").style.width=run.health+"%";
+  $("healthBar").style.background=run.health>55?"var(--teal)":run.health>28?"var(--amber)":"var(--red)";
+  $("gBudget").textContent="$"+run.budget;
+  $("budgetBar").style.width=(run.budget/run.scenario.budget*100)+"%";
+  $("gDemand").textContent=run.demand.toLocaleString();
+  $("gCap").textContent=run.capacity.toLocaleString();
+  $("gLat").textContent=run.latencyMs;
+  $("gLat").style.color=run.latencyMs>400?"var(--red)":run.latencyMs>180?"var(--amber)":"var(--text)";
+  $("gDrop").textContent=run.dropped.toLocaleString();
+  $("alert").className="alert"+(run.nodeDown?" show":"");
+  for(const a of Object.values(ACTIONS)){
+    const b=$("act-"+a.id), cd=(run.cooldowns[a.id]||0)-run.tick;
+    if(timer && !botMode) b.disabled = cd>0 || run.budget<a.cost ||
+      (a.id==="failover"&&!run.nodeDown) || (a.id==="killSlow"&&run.slowQueries===0);
+    b.querySelector(".cd").style.width = cd>0 ? (cd/a.cooldown*100)+"%" : "0";
+    b.classList.toggle("urgent",(a.id==="failover"&&run.nodeDown)||(a.id==="killSlow"&&run.slowQueries>0));
+  }
+  $("log").innerHTML = run.log.slice(0,7).map(l=>
+    `<div class="${l.kind}">[${String(Math.floor(l.tick/2)).padStart(2,"0")}s] ${l.text}</div>`).join("")
+    || `<div class="sys">› all quiet… for now.</div>`;
+}
+
+// cluster canvas: primary + replicas, packet flow, status colors
+function nodePos(i,n,w,h){
+  if(i===0) return [w*0.5,h*0.42];
+  const others=n-1, idx=i-1;
+  const spread=Math.min(0.72,0.24*others);
+  const x=others===1?0.5:0.5-spread/2+spread*(idx/(others-1));
+  return [w*x,h*0.82];
+}
+function spawnPackets(){
+  if(reduced) return;
+  const n=Math.min(26,Math.round(run.demand/110));
+  for(let i=0;i<n;i++) packets.push({t:0,speed:.012+Math.random()*.02,
+    lane:Math.random(),drop:Math.random()<run.errorRate});
+  packets=packets.slice(-160);
+}
+function drawCluster(){
+  const c=$("cluster"),x=c.getContext("2d"),w=c.width,h=c.height;
+  x.clearRect(0,0,w,h);
+  const n=1+run.replicas, pos=Array.from({length:n},(_,i)=>nodePos(i,n,w,h));
+  // links
+  x.strokeStyle="#22314f"; x.lineWidth=2;
+  for(let i=1;i<n;i++){ x.beginPath(); x.moveTo(...pos[0]); x.lineTo(...pos[i]); x.stroke(); }
+  // packets: clients (top) -> primary -> replicas
+  packets=packets.filter(p=>p.t<1);
+  for(const p of packets){
+    p.t+=p.speed;
+    const sx=w*(0.08+p.lane*0.84), sy=18;
+    let px,py;
+    if(p.t<0.55){ const k=p.t/0.55; px=sx+(pos[0][0]-sx)*k; py=sy+(pos[0][1]-sy)*k; }
+    else { const k=(p.t-0.55)/0.45, tgt=pos[1+((p.lane*97)|0)%Math.max(1,n-1)]||pos[0];
+      px=pos[0][0]+(tgt[0]-pos[0][0])*k; py=pos[0][1]+(tgt[1]-pos[0][1])*k; }
+    x.fillStyle=p.drop?"#ff4d5e":"#2dd4a7";
+    x.beginPath(); x.arc(px,py,3,0,7); x.fill();
+  }
+  // clients row
+  x.fillStyle="#93a4c0"; x.font="700 12px monospace"; x.textAlign="center";
+  x.fillText("CLIENTS · "+run.demand.toLocaleString()+" qps",w/2,14);
+  // nodes as database cylinders
+  pos.forEach(([px,py],i)=>{
+    const down=i===0&&run.nodeDown, r=i===0?44:34;
+    const pulse=reduced?0:Math.sin(Date.now()/380+i)*2;
+    x.fillStyle=down?"#3a1420":"#13233f";
+    x.strokeStyle=down?"#ff4d5e":i===0?"#ffb224":"#4da3ff"; x.lineWidth=2.5;
+    x.beginPath(); x.ellipse(px,py-r*0.55+pulse*0.2,r,r*0.32,0,0,7); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(px-r,py-r*0.55); x.lineTo(px-r,py+r*0.55);
+    x.ellipse(px,py+r*0.55,r,r*0.32,0,Math.PI,0,true); x.lineTo(px+r,py-r*0.55); x.stroke();
+    x.fillStyle=down?"#ff8f9a":"#eef3fb"; x.font="900 13px monospace";
+    x.fillText(down?"DOWN":i===0?"PRIMARY":"REPLICA "+i,px,py+5);
+  });
+  // status chips
+  x.textAlign="left"; x.font="700 12px monospace"; x.fillStyle="#93a4c0";
+  x.fillText(`cache ${(run.cacheHit*100)|0}% · bloat ${(run.bloat*100)|0}% · lag ${run.lagMs}ms · slow ${run.slowQueries} · idx L${run.indexLevel}`,14,h-12);
+  if(timer&&!run.done) requestAnimationFrame(drawCluster);
+}
+function drawChart(){
+  const c=$("chart"),x=c.getContext("2d"),w=c.width,h=c.height;
+  x.clearRect(0,0,w,h);
+  const hist=run.history; if(hist.length<2){
+    x.fillStyle="#93a4c0"; x.font="700 12px monospace";
+    x.fillText("demand (amber) vs capacity (teal) — live",14,20); return;
+  }
+  const max=Math.max(...hist.map(p=>Math.max(p.demand,p.capacity)))*1.12;
+  const line=(key,color)=>{ x.strokeStyle=color; x.lineWidth=2.5; x.beginPath();
+    hist.forEach((p,i)=>{ const px=i/(RUN_TICKS-1)*w, py=h-8-(p[key]/max)*(h-24);
+      i?x.lineTo(px,py):x.moveTo(px,py); }); x.stroke(); };
+  line("capacity","#2dd4a7"); line("demand","#ffb224");
+  x.fillStyle="#93a4c0"; x.font="700 12px monospace";
+  x.fillText("demand (amber) vs capacity (teal)",14,16);
+}
+
+// confetti (lazy, small)
+function confetti(){
+  if(reduced) return;
+  const c=$("confetti"),x=c.getContext("2d");
+  c.width=innerWidth; c.height=innerHeight;
+  const ps=Array.from({length:130},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*0.4,
+    vy:2.4+Math.random()*3,vx:-1.6+Math.random()*3.2,s:5+Math.random()*7,
+    col:["#ffb224","#2dd4a7","#4da3ff","#ff4d5e"][(Math.random()*4)|0],r:Math.random()*7}));
+  let frames=0;
+  (function tick(){ x.clearRect(0,0,c.width,c.height);
+    for(const p of ps){ p.x+=p.vx; p.y+=p.vy; p.r+=.08;
+      x.save(); x.translate(p.x,p.y); x.rotate(p.r); x.fillStyle=p.col;
+      x.fillRect(-p.s/2,-p.s/2,p.s,p.s*0.62); x.restore(); }
+    if(++frames<190) requestAnimationFrame(tick); else x.clearRect(0,0,c.width,c.height);
+  })();
+}
+
+// count-up proof numbers
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return; io.unobserve(e.target);
+  e.target.classList.add("in");
+  e.target.querySelectorAll("[data-count]").forEach(el=>{
+    const target=+el.dataset.count,t0=performance.now();
+    (function up(t){ const k=Math.min(1,(t-t0)/1100);
+      el.textContent=Math.round(target*(1-Math.pow(1-k,3)));
+      if(k<1) requestAnimationFrame(up); })(t0);
+  });
+}),{threshold:.25});
+document.querySelectorAll(".reveal,.proof").forEach(el=>io.observe(el));
+
+// evidence table from generated file
+fetch("evidence.json").then(r=>r.json()).then(ev=>{
+  const by={};
+  for(const r of ev.rows) (by[r.scenario]??={})[r.operator]=r;
+  $("evGrid").innerHTML=Object.entries(by).map(([id,v])=>`
+    <div class="ev"><span class="tag2">${SCENARIOS[id].tag.toUpperCase()}</span>
+      <h4>${SCENARIOS[id].name}</h4>
+      <div class="big">${(v.bot.avgUptime*100).toFixed(1)}%</div>
+      <p>avg uptime operated (100 seeds) vs <span class="vs">${(v.idle.avgUptime*100).toFixed(1)}% idle</span>.<br>
+      Score ${v.bot.avgScore.toLocaleString()} vs ${v.idle.avgScore.toLocaleString()} ·
+      dropped ${v.bot.avgDropped.toLocaleString()} vs ${v.idle.avgDropped.toLocaleString()} ·
+      idle health ${v.idle.avgHealth}/100.</p></div>`).join("");
+}).catch(()=>{ $("evGrid").innerHTML=`<div class="ev"><p>Run <b>npm run evidence</b> to generate evidence.json (600 runs).</p></div>`; });
+
+reset();
+</script>
+</body>
+</html>

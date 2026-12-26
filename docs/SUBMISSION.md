@@ -51,8 +51,8 @@ Multiplayer on-call shifts, real Postgres EXPLAIN-plan mini-games, scenario edit
 JavaScript, HTML5 Canvas, Node.js (tests/evidence), Python/Pillow + ffmpeg (assets/video)
 
 ## Links (fill at submit time)
-- Live demo: <deploy URL>
-- Repo: <github URL>
+- Live demo: https://agungvg.github.io/titanops/
+- Repo: https://github.com/agungvg/titanops
 - Video: assets/demo.mp4 (13s) — upload to YouTube/Vimeo for Devpost field if required
 
 ## Gallery
